@@ -118,3 +118,36 @@
     "message": "Disease Deleted",
 }
 ```
+
+## Search Disease
+- Endpoint : `/api/diseases/search`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+- Request Body : (all fields are required)
+```
+{
+	"names": ["A", "B"],
+}
+```
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Search diseases result",
+    "data": [
+        {
+            "_id": "5fad0ca8366afc59745cbfdc",
+            "name": "A",
+            "description": "Desc A",
+            "treatment": "Treat A",
+        },
+        {
+            "_id": "5fad0cb5366afc59745cbfdd",
+            "name": "B",
+            "description": "Desc B",
+            "treatment": "Treat B",
+        },
+    ]
+}
+```
