@@ -119,7 +119,7 @@
 }
 ```
 
-## Search Disease
+## Search Diseases
 - Endpoint : `/api/diseases/search`
 - HTTP Method : `POST`
 - Request Header :
