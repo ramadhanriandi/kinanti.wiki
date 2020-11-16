@@ -28,12 +28,12 @@
 ```
 
 ## Get Disease by Id
-- Endpoint : `/api/diseases/{diseases_id}`
+- Endpoint : `/api/diseases/{disease_id}`
 - HTTP Method : `GET`
 - Request Header :
 	- Accept : `application/json`
 - Path Variable :
-	- `diseases_id` : string
+	- `disease_id` : string
 - Response Body (Success) :
 ```
 {
@@ -81,7 +81,7 @@
 - Request Header :
 	- Accept : `application/json`
 - Path Variable :
-	- `diseases_id` : string
+	- `disease_id` : string
 - Request Body : (all fields are optional)
 ```
 {
@@ -110,7 +110,7 @@
 - Request Header :
 	- Accept : `application/json`
 - Path Variable :
-	- `diseases_id` : string
+	- `disease_id` : string
 - Response Body (Success) :
 ```
 {
@@ -149,5 +149,132 @@
             "treatment": "Treat B",
         },
     ]
+}
+```
+
+# Doctor API
+
+## Get All Doctors
+- Endpoint : `/api/doctors`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Doctors Fetched",
+    "data": [
+        {
+            "_id": "5fad0ca8366afc59745cbfdc",
+            "name": "Doctor A",
+            "description": "Desc A",
+            "address": "Address A",
+            "schedules": ["09:00", "10:00", "11:00"],
+        },
+        {
+            "_id": "5fad0cb5366afc59745cbfdd",
+            "name": "Doctor B",
+            "description": "Desc B",
+            "address": "Address B",
+            "schedules": ["09:00", "10:00", "11:00"],
+        },
+    ]
+}
+```
+
+## Get Doctor by Id
+- Endpoint : `/api/doctors/{doctor_id}`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `doctor_id` : string
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Doctor Details",
+    "data": {
+        "_id": "5fad0ca8366afc59745cbfdc",
+        "name": "Doctor A",
+        "description": "Desc A",
+        "address": "Address A",
+        "schedules": ["09:00", "10:00", "11:00"],
+    }
+}
+```
+
+## Post Doctor
+- Endpoint : `/api/doctors`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+- Request Body : (all fields are required)
+```
+{
+	"name": "Doctor A",
+	"description": "Desc A",
+        "address": "Address A",
+        "schedules": ["09:00", "10:00", "11:00"],
+}
+```
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "New doctor Added!",
+    "data": {
+        "_id": "5fad0ca8366afc59745cbfdc",
+        "name": "Doctor A",
+        "description": "Desc A",
+        "address": "Address A",
+        "schedules": ["09:00", "10:00", "11:00"],
+    }
+}
+```
+
+## Update Doctor
+- Endpoint : `/api/doctors/{doctor_id}`
+- HTTP Method : `PUT`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `doctor_id` : string
+- Request Body : (all fields are optional)
+```
+{
+	"name": "Doctor A",
+	"description": "Desc A",
+        "address": "Address A",
+        "schedules": ["09:00", "10:00", "11:00"],
+}
+```
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Doctor Updated Successfully",
+    "data": {
+        "_id": "5fad0ca8366afc59745cbfdc",
+        "name": "Doctor A",
+        "address": "Address A",
+        "schedules": ["09:00", "10:00", "11:00"],
+    }
+}
+```
+
+## Delete Doctor
+- Endpoint : `/api/doctors/{doctor_id}`
+- HTTP Method : `DELETE`
+- Request Header :
+	- Accept : `application/json`
+- Path Variable :
+	- `doctor_id` : string
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Doctor Deleted",
 }
 ```
