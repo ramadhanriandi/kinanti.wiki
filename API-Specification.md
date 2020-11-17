@@ -290,7 +290,7 @@
 ```
 {
     "status": "success",
-    "message": "Doctors Fetched",
+    "message": "Available Doctor Schedules",
     "data": [
         {
             "_id": "5fad0ca8366afc59745cbfdc",
