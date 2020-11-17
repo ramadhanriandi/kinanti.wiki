@@ -314,7 +314,7 @@
 - HTTP Method : `GET`
 - Request Header :
 	- Accept : `application/json`
-- Request Parameters :
+- Request Parameters : (must choose one only)
 	- `user_id` : string (ex: `12345`)
 	- `date` : string (ex: `2020-11-18`)
 - Response Body (Success) :
