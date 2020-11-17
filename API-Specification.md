@@ -315,8 +315,8 @@
 - Request Header :
 	- Accept : `application/json`
 - Request Parameters :
-	- `user_id` : string (ex: 12345)
-        - `date` : string (ex: 2020-11-18)
+	- `user_id` : string (ex: `12345`)
+	- `date` : string (ex: `2020-11-18`)
 - Response Body (Success) :
 ```
 {
