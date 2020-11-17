@@ -278,3 +278,33 @@
     "message": "Doctor Deleted",
 }
 ```
+
+# Reservation API
+## Post Reservation
+- Endpoint : `/api/reservations`
+- HTTP Method : `POST`
+- Request Header :
+	- Accept : `application/json`
+- Request Body : (all fields are required)
+```
+{
+	"name": "Ibu A",
+	"user_id": "1234567890",
+        "doctor_id": "5fad0ca8366afc59745cbfdc",
+        "datetime": "2020-11-18T10:00:00.000Z",     // means that reservation take on Nov 18, 2020 at 10.00am
+}
+```
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "New Reservation Added!",
+    "data": {
+        "_id": "5fad0ca8366afc59745cbfdc",
+	"name": "Ibu A",
+	"user_id": "1234567890",
+        "doctor_id": "5fad0ca8366afc59745cbfdc",
+        "datetime": "2020-11-18T10:00:00.000Z",
+    }
+}
+```
