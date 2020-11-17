@@ -279,7 +279,39 @@
 }
 ```
 
+## Get All Available Doctors by Date
+- Endpoint : `/api/doctors/available`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Request Parameters : (required)
+	- `date` : string (ex: `2020-11-18`)
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Doctors Fetched",
+    "data": [
+        {
+            "_id": "5fad0ca8366afc59745cbfdc",
+            "name": "Doctor A",
+            "description": "Desc A",
+            "address": "Address A",
+            "schedules": ["09:00", "10:00", "11:00"],
+        },
+        {
+            "_id": "5fad0cb5366afc59745cbfdd",
+            "name": "Doctor B",
+            "description": "Desc B",
+            "address": "Address B",
+            "schedules": ["09:00", "10:00", "11:00"],
+        },
+    ]
+}
+```
+
 # Reservation API
+
 ## Post Reservation
 - Endpoint : `/api/reservations`
 - HTTP Method : `POST`
