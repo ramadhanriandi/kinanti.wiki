@@ -308,3 +308,34 @@
     }
 }
 ```
+
+## Get Reservation by User Id
+- Endpoint : `/api/reservations`
+- HTTP Method : `GET`
+- Request Header :
+	- Accept : `application/json`
+- Request Parameters :
+	- `user_id` : string
+- Response Body (Success) :
+```
+{
+    "status": "success",
+    "message": "Search reservations result",
+    "data": [
+        {
+            "_id": "5fad0ca8366afc59745cbfdc",
+            "name": "Ibu A",
+	    "user_id": "1234567890",
+            "doctor_id": "5fad0ca8366afc59745cbfdc",
+            "datetime": "2020-11-18T10:00:00.000Z",
+        },
+        {
+            "_id": "5fad0cb5366afc59745cbfdd",
+            "name": "Ibu A",
+	    "user_id": "1234567890",
+            "doctor_id": "5fad0ca8366afc59745cbfdc",
+            "datetime": "2020-11-18T11:00:00.000Z",
+        },
+    ]
+}
+```
