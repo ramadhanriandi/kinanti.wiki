@@ -285,28 +285,13 @@
 - Request Header :
 	- Accept : `application/json`
 - Request Parameters : (required)
-	- `date` : string (ex: `2020-11-18`)
+	- `date` : string (ex: `18 November 2020`)
 - Response Body (Success) :
 ```
 {
     "status": "success",
     "message": "Available Doctor Schedules",
-    "data": [
-        {
-            "_id": "5fad0ca8366afc59745cbfdc",
-            "name": "Doctor A",
-            "description": "Desc A",
-            "address": "Address A",
-            "schedules": ["09:00", "10:00", "11:00"],
-        },
-        {
-            "_id": "5fad0cb5366afc59745cbfdd",
-            "name": "Doctor B",
-            "description": "Desc B",
-            "address": "Address B",
-            "schedules": ["09:00", "10:00", "11:00"],
-        },
-    ]
+    "data": "List Dokter yang Tersedia:\n\n[1]\nNama: Doctor B\nDeskripsi: Desc B\nAlamat: Address B\nJadwal: 09:00 \n\n[2]\nNama: Doctor C\nDeskripsi: Desc C\nAlamat: Address C\nJadwal: 09:00 10:00 \n",
 }
 ```
 
