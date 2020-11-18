@@ -307,8 +307,9 @@
 {
 	"name": "Ibu A",
 	"user_id": "1234567890",
-        "doctor_id": "5fad0ca8366afc59745cbfdc",
-        "datetime": "2020-11-18T10:00:00.000Z",     // means that reservation take on Nov 18, 2020 at 10.00am
+        "doctor_name": "Doctor A",
+        "date": "18 November 2020",
+        "time": "10:00",
 }
 ```
 - Response Body (Success) :
